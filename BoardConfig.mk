@@ -34,6 +34,9 @@ TARGET_CPU_VARIANT := kryo300
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := volcano
 
+# Filesystem
+TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/config.fs
+
 # Metadata
 BOARD_USES_METADATA_PARTITION := true
 
